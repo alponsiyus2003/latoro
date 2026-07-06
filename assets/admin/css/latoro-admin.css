@@ -1,0 +1,69 @@
+/* =========================================================
+   Latoro - Override kecil untuk halaman admin/staff
+   Dibangun di atas SB Admin 2 (startbootstrap-sb-admin-2-gh-pages)
+   ========================================================= */
+
+:root {
+    --latoro-primary: #7fffd4;
+    --latoro-primary-dark: #4fd9b8;
+    --latoro-primary-text: #0d2f2a;
+    --latoro-font: 'Montserrat', sans-serif;
+}
+
+body,
+html,
+* {
+    font-family: var(--latoro-font);
+}
+
+.badge-role {
+    text-transform: uppercase;
+    font-size: 0.6rem;
+    letter-spacing: 0.03rem;
+    vertical-align: middle;
+}
+
+.sidebar .sidebar-brand i.fa-tshirt {
+    font-size: 1.6rem;
+}
+
+.bg-gradient-primary {
+    background-color: var(--latoro-primary) !important;
+    background-image: linear-gradient(180deg, var(--latoro-primary) 10%, var(--latoro-primary-dark) 100%) !important;
+}
+
+.sidebar-dark .nav-item.active>.nav-link,
+.sidebar .nav-item .nav-link:hover,
+.sidebar .nav-item .nav-link:focus {
+    background-color: rgba(13, 47, 42, 0.18) !important;
+    color: var(--latoro-primary-text) !important;
+}
+
+.sidebar-dark .nav-item .nav-link,
+.sidebar .sidebar-brand-text,
+.sidebar .sidebar-heading {
+    color: var(--latoro-primary-text) !important;
+}
+
+.btn-primary,
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:not(:disabled):not(.disabled).active,
+.btn-primary:not(:disabled):not(.disabled):active,
+.page-item.active .page-link,
+.page-item.active .page-link:hover {
+    background-color: var(--latoro-primary) !important;
+    border-color: var(--latoro-primary) !important;
+    color: var(--latoro-primary-text) !important;
+}
+
+.badge-primary {
+    background-color: var(--latoro-primary) !important;
+    color: var(--latoro-primary-text) !important;
+}
+
+.text-primary,
+.nav-link.active,
+a {
+    color: var(--latoro-primary-dark) !important;
+}

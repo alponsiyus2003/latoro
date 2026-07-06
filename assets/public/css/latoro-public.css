@@ -1,0 +1,242 @@
+/* =========================================================
+   Latoro - Override & komponen tambahan untuk halaman publik
+   Dibangun di atas TemplateMo 562 Space Dynamic
+   ========================================================= */
+
+html,
+body {
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main,
+.page-content,
+.container {
+    flex: 1 0 auto;
+}
+
+.logo h4 {
+    margin: 0;
+}
+
+
+/* Item menu terakhir (tombol) dibuat aktif untuk halaman non-anchor */
+
+.header-area .main-nav .nav li a.btn-nav {
+    color: #fff !important;
+}
+
+
+/* Badge status kecil, dipakai di beberapa halaman transaksi */
+
+.badge-role {
+    text-transform: uppercase;
+    font-size: 0.65rem;
+    letter-spacing: 0.03rem;
+}
+
+
+/* Kartu layanan/konten generik untuk halaman order, riwayat, pembayaran, dsb */
+
+.latoro-card {
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgba(30, 30, 30, 0.08);
+    border: 1px solid #f0f0f0;
+    overflow: hidden;
+}
+
+.latoro-card .latoro-card-header {
+    background: #1e1e1e;
+    color: #fff;
+    padding: 1rem 1.5rem;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+
+.latoro-card .latoro-card-header i {
+    color: #fe3f40;
+    margin-right: 0.4rem;
+}
+
+.latoro-card .latoro-card-body {
+    padding: 1.5rem;
+}
+
+
+/* Tombol gaya template (bulat, warna aksen) dipakai untuk form biasa */
+
+.btn-latoro-primary {
+    display: inline-block;
+    background-color: #fe3f40;
+    border: none;
+    font-size: 15px;
+    color: #fff;
+    text-transform: capitalize;
+    padding: 12px 25px;
+    border-radius: 23px;
+    letter-spacing: 0.25px;
+    transition: all .3s ease;
+}
+
+.btn-latoro-primary:hover {
+    background-color: #e5302f;
+    color: #fff;
+}
+
+.btn-latoro-outline {
+    display: inline-block;
+    background-color: transparent;
+    border: 1px solid #fff;
+    font-size: 15px;
+    color: #fff;
+    text-transform: capitalize;
+    padding: 11px 25px;
+    border-radius: 23px;
+    letter-spacing: 0.25px;
+    transition: all .3s ease;
+}
+
+.btn-latoro-outline:hover {
+    background-color: #fff;
+    color: #1e1e1e;
+}
+
+
+/* Form dasar Bootstrap 5 disesuaikan warna aksen template */
+
+.latoro-form .form-control:focus,
+.latoro-form .form-select:focus {
+    border-color: #fe3f40;
+    box-shadow: 0 0 0 0.2rem rgba(254, 63, 64, 0.15);
+}
+
+.latoro-form label {
+    font-weight: 600;
+    color: #2a2a2a;
+    margin-bottom: .35rem;
+}
+
+
+/* Tabel di halaman publik (riwayat pesanan) */
+
+.latoro-table thead {
+    background: #1e1e1e;
+    color: #fff;
+}
+
+.latoro-table thead th {
+    border: none;
+    font-weight: 600;
+}
+
+
+/* Halaman auth (login/register) - tema gelap konsisten dgn template */
+
+.auth-wrapper {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1e1e1e 0%, #2a2a2a 100%);
+    display: flex;
+    align-items: center;
+    padding: 3rem 0;
+}
+
+.auth-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, .25);
+}
+
+.auth-side {
+    background: linear-gradient(160deg, #fe3f40 0%, #ff4d61 100%);
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 3rem 2rem;
+    height: 100%;
+    text-align: center;
+}
+
+.auth-side i {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+}
+
+.form-control-auth {
+    border-radius: 30px;
+    padding: 0.75rem 1.25rem;
+    border: 1px solid #eee;
+    font-size: 0.9rem;
+}
+
+.form-control-auth:focus {
+    border-color: #fe3f40;
+    box-shadow: 0 0 0 0.2rem rgba(254, 63, 64, 0.15);
+}
+
+
+/* Hero khusus beranda Latoro */
+
+.hero-latoro-badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, .12);
+    color: #fff;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin-bottom: 14px;
+    letter-spacing: .3px;
+}
+
+footer.site-footer {
+    background: #fff;
+    color: #0d2f2a;
+    padding: 2rem 0 1.5rem;
+    border-top: 1px solid #e9ecef;
+}
+
+footer.site-footer a {
+    color: #0d2f2a;
+}
+
+footer.site-footer p,
+footer.site-footer strong,
+footer.site-footer small,
+footer.site-footer .fw-semibold,
+footer.site-footer .opacity-75 {
+    color: #0d2f2a !important;
+}
+
+footer.site-footer .opacity-75 {
+    opacity: 0.8;
+}
+
+.review-stars {
+    display: flex;
+    gap: 0.2rem;
+}
+
+.review-star-btn {
+    background: transparent;
+    border: none;
+    padding: 0;
+    font-size: 1.2rem;
+    line-height: 1;
+    color: #d1d5db;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.review-star-btn.active,
+.review-star-btn:hover {
+    color: #f4b400;
+}
